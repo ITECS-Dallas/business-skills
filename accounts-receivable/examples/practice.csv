@@ -1,0 +1,5 @@
+invoice_id,customer,due_date,balance_usd,open_dispute,recipient,last_contact,notes
+A-101,Maple Glass,2026-05-31,1200.00,no,ap@mapleglass.example,none,
+A-102,Summit Print,2026-05-16,800.00,yes,ap@summitprint.example,none,Freight charge under review
+A-103,Haven Supply,2026-06-10,500.00,no,ap@havensupply.example,2026-06-29,Spoke with accounts payable
+A-104,Elm Studio,2026-06-15,300.00,no,,none,
