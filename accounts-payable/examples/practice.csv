@@ -1,0 +1,6 @@
+row_id,vendor_id,bill_number,amount_usd,receipt
+B1,V10,814,600.00,yes
+B2,V20,227,400.00,yes
+B3,V10,814,600.00,yes
+B4,V30,415,300.00,no
+B5,V40,814,100.00,yes
